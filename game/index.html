@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embervale — The Crown Road</title>
+<meta name="description" content="A tiny open-world game: six regions, a seven-quest chain, a horse, and a festival crown to light.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="view" width="1280" height="800"></canvas>
+  <section id="title-card" aria-label="Title screen">
+    <p class="eyebrow">A tiny open world in one valley</p>
+    <h1>Embervale</h1>
+    <p class="subtitle">The Crown Road</p>
+    <p class="blurb">
+      Cross a living valley on foot or on horseback: deliver the mayor's letter,
+      gather moonherbs, light the lake beacons, brave the Sunscar Desert and
+      ring the bell on Frostpeak before the festival crown is lit.
+    </p>
+    <button id="play-button" type="button">Begin the journey</button>
+    <ul class="keys">
+      <li><kbd>W A S D</kbd> move</li>
+      <li><kbd>Shift</kbd> sprint</li>
+      <li><kbd>E</kbd> talk / interact</li>
+      <li><kbd>F</kbd> mount horse</li>
+      <li><kbd>Space</kbd> sword swing</li>
+      <li><kbd>M</kbd> world map</li>
+      <li><kbd>Mouse</kbd> click to set a waypoint</li>
+    </ul>
+  </section>
+  <div id="toast" role="status" aria-live="polite"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
